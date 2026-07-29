@@ -1,0 +1,15 @@
+{
+  "name": "osm_climbing_rss",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build-feed": "bun run src/index.ts",
+    "typecheck": "bun x tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/bun": "latest",
+    "typescript": "^7.0.2"
+  }
+}
