@@ -1,3 +1,5 @@
+# This repository is archived. Please use https://ecstrema.github.io/bloknote/settings for climbing osm rss feeds.
+
 # OSM climbing RSS (Quebec)
 
 Very small Bun + TypeScript app that:
